@@ -1,4 +1,4 @@
-# Vusal Isayev
+# Vüsal İsayev
 
 \<p align="center">   \<img src="assets/anime-banner.png" width="100%" alt="Dark anime samurai banner"/> \</p>
 
