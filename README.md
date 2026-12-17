@@ -1,25 +1,23 @@
-<div align="center">
-  <img src="assets/cyber-banner.png" alt="Anime samurai cybersecurity banner" width="100%" />
+# Vusal Isayev
 
-  <img src="https://skillicons.dev/icons?i=linux,python,go,cpp" alt="Linux, Python, Go, C++" />
+\<p align="center">   \<img src="assets/anime-banner.png" width="100%" alt="Dark anime samurai banner"/> \</p>
 
-  <br />
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=linux,python,go,cpp](https://skillicons.dev/icons?i=linux,python,go,cpp)" alt="Linux, Python, Go, C++"/> \</p>
 
-  <img src="https://img.shields.io/badge/eCPPT-INE-111111?style=flat-square" alt="eCPPT" />
-  <img src="https://img.shields.io/badge/eWPTX-INE-111111?style=flat-square" alt="eWPTX" />
+\<p align="center">   \<img src="[https://img.shields.io/badge/eCPPT-INE-111111?style=for-the-badge](https://img.shields.io/badge/eCPPT-INE-111111?style=for-the-badge)" alt="eCPPT"/>   \<img src="[https://img.shields.io/badge/eWPTX-INE-111111?style=for-the-badge](https://img.shields.io/badge/eWPTX-INE-111111?style=for-the-badge)" alt="eWPTX"/> \</p>
 
-  <br /><br />
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square\&logo=burpsuite\&logoColor=white)" alt="Burp Suite"/>
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-214478?style=flat-square](https://img.shields.io/badge/Nmap-214478?style=flat-square)" alt="Nmap"/>
+&#x20; \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=flat-square](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)" alt="Metasploit"/>
+&#x20; \<img src="[https://img.shields.io/badge/Ghidra-000000?style=flat-square](https://img.shields.io/badge/Ghidra-000000?style=flat-square)" alt="Ghidra"/>
+\</p>
 
-  <img src="https://cdn.simpleicons.org/burpsuite/FF6633" alt="Burp Suite" height="34" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/metasploit/2596CD" alt="Metasploit" height="34" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" height="34" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" height="34" />
+\<p align="center">
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=vusalGIT&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=vusalGIT\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Stats"/>
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vusalGIT&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=vusalGIT\&layout=compact\&hide_border=true\&theme=transparent)" alt="Top Languages"/>
+\</p>
 
-  <br /><br />
-
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=vusalGIT&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vusalGIT&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
-
-  <br />
-  <i>Hack. Learn. Repeat.</i>
-</div>
+\<p align="center">
+&#x20; \<i>Hack. Learn. Repeat.\</i>
+\</p>
