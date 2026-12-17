@@ -8,21 +8,22 @@
   <img src="https://skillicons.dev/icons?i=linux,python,go,cpp" alt="Technologies"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/eCPPT-INE-111111?style=for-the-badge" alt="eCPPT"/>
-  <img src="https://img.shields.io/badge/eWPTX-INE-111111?style=for-the-badge" alt="eWPTX"/>
-</p>
+### Certifications
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
-  <img src="https://img.shields.io/badge/Nmap-214478?style=flat-square" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" alt="Metasploit"/>
-  <img src="https://img.shields.io/badge/Ghidra-000000?style=flat-square" alt="Ghidra"/>
+  <a href="https://ine.com/"><img src="https://img.shields.io/badge/eCPPT-000000?style=for-the-badge&logo=ine&logoColor=white" alt="eCPPT"/></a>
+  <a href="https://ine.com/"><img src="https://img.shields.io/badge/eWPTX-000000?style=for-the-badge&logo=ine&logoColor=white" alt="eWPTX"/></a>
 </p>
+
+### Tools
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vusalGIT&show_icons=true&hide_border=true&theme=transparent" height="160" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vusalGIT&layout=compact&hide_border=true&theme=transparent" height="160" alt="Top Languages"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/>
+  <img src="https://img.shields.io/badge/Impacket-333333?style=for-the-badge" alt="Impacket"/>
+  <img src="https://img.shields.io/badge/BloodHound-EC2027?style=for-the-badge" alt="BloodHound"/>
+  <img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge" alt="SQLmap"/>
+  <img src="https://img.shields.io/badge/ffuf-111111?style=for-the-badge" alt="ffuf"/>
+  <img src="https://img.shields.io/badge/Ghidra-000000?style=for-the-badge" alt="Ghidra"/>
 </p>
-
-<p align="center"><i>Hack. Learn. Repeat.</i></p>
