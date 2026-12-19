@@ -10,6 +10,6 @@
 
 <p align="center">
   <img src="assets/ewptx.jpg" alt="eWPTX" width="120" height="180"/>
-  <img src="assets/ecppt.jpg" alt="eCPPT" width="120" height="120"/>
+  <img src="assets/ecppt.jpg" alt="eCPPT" width="120" height="100"/>
 </p>
 
