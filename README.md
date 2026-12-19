@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ewptx.jpg" alt="cert banner"/>
+  <img src="assets/ewptx.jpg,assets/ecppt.jpg" alt="cert banner"/>
   <img src="assets/ecppt.jpg" alt="cert banner"/>
 </p>
 
